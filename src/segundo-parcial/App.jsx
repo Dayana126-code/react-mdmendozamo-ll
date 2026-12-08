@@ -3,12 +3,14 @@ import Perfil from './components/Perfil';
 import SobreMi from './components/SobreMi';
 import Formacion from './components/Formacion';
 import Habilidades from './components/Habilidades';
+import Contacto from './components/Contacto';
 import Footer from './components/Footer';
 
 function App() {
   return (
     <div className="container-fluid">
       <div className="row">
+
         <div className="col-12">
           <Navbar />
         </div>
@@ -30,8 +32,13 @@ function App() {
         </div>
 
         <div className="col-12">
+          <Contacto />
+        </div>
+
+        <div className="col-12">
           <Footer />
         </div>
+
       </div>
     </div>
   );

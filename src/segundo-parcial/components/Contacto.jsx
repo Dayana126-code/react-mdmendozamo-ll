@@ -59,72 +59,83 @@ function Contacto() {
   return (
     <section id="contacto" className="container py-5">
       <div className="row justify-content-center">
-        <div className="col-md-8 col-lg-6">
+        <div className="col-md-9 col-lg-7">
 
-          <h2 className="text-center mb-4">
-            <i className="bi bi-envelope-fill me-2"></i>
+          <h2 className="text-center mb-3">
+            <i className="bi bi-envelope-paper-fill me-2"></i>
             Contacto
           </h2>
 
-          <div className="card shadow p-4">
-            <form onSubmit={manejarEnvio}>
+          <p className="text-center mb-4">
+            ¿Deseas comunicarte conmigo? Envíame un mensaje.
+          </p>
 
-              <div className="mb-3">
-                <label className="form-label">
-                  Nombre completo
-                </label>
-                <input
-                  type="text"
-                  className="form-control"
-                  placeholder="Escriba su nombre"
-                  value={nombre}
-                  onChange={(e) => setNombre(e.target.value)}
-                />
-              </div>
+          <div className="card border-0 shadow-sm">
+            <div className="card-body p-4 p-md-5">
 
-              <div className="mb-3">
-                <label className="form-label">
-                  Correo electrónico
-                </label>
-                <input
-                  type="email"
-                  className="form-control"
-                  placeholder="ejemplo@correo.com"
-                  value={correo}
-                  onChange={(e) => setCorreo(e.target.value)}
-                />
-              </div>
+              <form onSubmit={manejarEnvio}>
 
-              <div className="mb-3">
-                <label className="form-label">
-                  Mensaje
-                </label>
-                <textarea
-                  className="form-control"
-                  rows="4"
-                  placeholder="Escriba su mensaje..."
-                  value={mensaje}
-                  onChange={(e) => setMensaje(e.target.value)}
-                ></textarea>
-              </div>
-
-              <button
-                type="submit"
-                className="btn btn-primary w-100"
-                disabled={cargando}
-              >
-                <i className="bi bi-send-fill me-2"></i>
-                {cargando ? "Enviando..." : "Enviar mensaje"}
-              </button>
-
-              {respuesta && (
-                <div className={`alert alert-${tipoRespuesta} mt-3 mb-0`}>
-                  {respuesta}
+                <div className="mb-4">
+                  <label className="form-label">
+                    <i className="bi bi-person me-2"></i>
+                    Nombre completo
+                  </label>
+                  <input
+                    type="text"
+                    className="form-control"
+                    placeholder="Escriba su nombre"
+                    value={nombre}
+                    onChange={(e) => setNombre(e.target.value)}
+                  />
                 </div>
-              )}
 
-            </form>
+                <div className="mb-4">
+                  <label className="form-label">
+                    <i className="bi bi-envelope me-2"></i>
+                    Correo electrónico
+                  </label>
+                  <input
+                    type="email"
+                    className="form-control"
+                    placeholder="ejemplo@correo.com"
+                    value={correo}
+                    onChange={(e) => setCorreo(e.target.value)}
+                  />
+                </div>
+
+                <div className="mb-4">
+                  <label className="form-label">
+                    <i className="bi bi-chat-left-text me-2"></i>
+                    Mensaje
+                  </label>
+                  <textarea
+                    className="form-control"
+                    rows="5"
+                    placeholder="Escriba su mensaje..."
+                    value={mensaje}
+                    onChange={(e) => setMensaje(e.target.value)}
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  className="btn btn-primary w-100"
+                  disabled={cargando}
+                >
+                  <i className="bi bi-send-fill me-2"></i>
+                  {cargando ? "Enviando..." : "Enviar mensaje"}
+                </button>
+
+                {respuesta && (
+                  <div className={`alert alert-${tipoRespuesta} mt-4 mb-0`}>
+                    {respuesta}
+                  </div>
+                )}
+
+              </form>
+            </div>
           </div>
+
         </div>
       </div>
     </section>

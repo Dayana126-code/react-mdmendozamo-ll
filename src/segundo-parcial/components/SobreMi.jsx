@@ -2,13 +2,18 @@ function SobreMi() {
   return (
     <section id="sobre-mi" className="bg-light py-5">
       <div className="container">
-        <h2 className="text-center fw-bold mb-4">Sobre mí</h2>
+
+        <h2 className="text-center fw-bold mb-5">
+          Sobre mí
+        </h2>
 
         <div className="row g-4">
+
           <div className="col-md-6">
-            <div className="card h-100 shadow-sm border-0">
+            <div className="card h-100 border-0 shadow-sm">
               <div className="card-body">
-                <h4 className="text-primary">Descripción personal</h4>
+                <i className="bi bi-person-heart fs-2 mb-3"></i>
+                <h4>Descripción personal</h4>
                 <p>
                   Soy una persona responsable, respetuosa y dedicada.
                   Me gusta aprender cosas nuevas, trabajar en equipo
@@ -19,9 +24,10 @@ function SobreMi() {
           </div>
 
           <div className="col-md-6">
-            <div className="card h-100 shadow-sm border-0">
+            <div className="card h-100 border-0 shadow-sm">
               <div className="card-body">
-                <h4 className="text-primary">Objetivos laborales</h4>
+                <i className="bi bi-bullseye fs-2 mb-3"></i>
+                <h4>Objetivos laborales</h4>
                 <p>
                   Mi objetivo es adquirir experiencia, fortalecer mis
                   conocimientos y desarrollar habilidades que me
@@ -32,9 +38,10 @@ function SobreMi() {
           </div>
 
           <div className="col-md-6">
-            <div className="card h-100 shadow-sm border-0">
+            <div className="card h-100 border-0 shadow-sm">
               <div className="card-body">
-                <h4 className="text-primary">Intereses</h4>
+                <i className="bi bi-lightbulb fs-2 mb-3"></i>
+                <h4>Intereses</h4>
                 <p>
                   Me interesa la tecnología, la informática,
                   el diseño web y el aprendizaje de nuevas herramientas.
@@ -44,9 +51,10 @@ function SobreMi() {
           </div>
 
           <div className="col-md-6">
-            <div className="card h-100 shadow-sm border-0">
+            <div className="card h-100 border-0 shadow-sm">
               <div className="card-body">
-                <h4 className="text-primary">Fortalezas</h4>
+                <i className="bi bi-star fs-2 mb-3"></i>
+                <h4>Fortalezas</h4>
                 <p>
                   Responsabilidad, comunicación, creatividad,
                   compromiso, organización y trabajo en equipo.
@@ -54,10 +62,11 @@ function SobreMi() {
               </div>
             </div>
           </div>
+
         </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default SobreMi
+export default SobreMi;
